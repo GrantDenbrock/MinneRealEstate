@@ -367,32 +367,43 @@ https://www.zillow.com/homedetails/5808-Ewing-Ave-S-Edina-MN-55410/1886275_zpid/
 
 # 12 6121 Beard Ave S
 
-Unconfirmed
+Edina • 55410 • Active (as of 2026-12-05)
 
 ## Property profile
 
-4 bedrooms \| 2 reported bathrooms \| Built 1955 \| Not recorded
+4 bedrooms | 2 bathrooms (1 full, 1 three-quarter) | Built 1955 | 2-car attached
 
-Reported area: 2,506 sq ft; above grade: Not recorded; below grade: Not recorded. Lot: 9,147 sq ft. Annual taxes: Not recorded.
+Finished area: 2,506 sq ft; above grade: 1,392; below grade: 1,114 (44.5%). Total building area 2,784 sq ft. Lot: 9,147 sq ft. Annual taxes: $8,033 (2026); $7,532 (2025).
 
-Location: north of rectangle, by 62
+Location: north of rectangle, by 62 (user observation); Strachauer Park, about one block from park.
 
 ## Listing and sale history
 
-| Event            | Date         | Price        |
-|------------------|--------------|--------------|
-| Current listing  | Not recorded | \$700,000    |
-| Recorded sale    | Not recorded | Not recorded |
-| Previous listing | Not recorded | Not recorded |
-| Previous sale    | Not recorded | \$538,000    |
+| Event | Date | Price |
+|---|---|---:|
+| Earlier listing | 2013-06-30 | $300,000 |
+| Earlier sale | 2013-08-15 | $288,000 |
+| Previous listing | 2019-04-05 | $549,000 |
+| Pending | 2019-04-16 | $549,000 |
+| Previous sale | 2019-06-10 | $538,023 |
+| Current listing | 2026-12-01 | $700,000 |
+| Current sale | Not recorded | Not recorded |
+
+Asking price / finished area: $279.33 per sq ft. Asking price 30.1% above 2019 sale; not realized appreciation.
 
 ## Detailed notes and verification flags
 
-Previous sold date supplied as 2029-06-10 (future date); needs verification. Baths: 1 full, 1 three-quarter.
+Updated rambler with granite kitchen counters, stainless appliances, hardwood floors, three main-level bedrooms, main-floor laundry, three-season porch connecting attached garage, finished lower level with fourth bedroom/Murphy bed, recreation area, two egress windows, storage and second laundry. Two fireplaces, paver patio, shed, stone/cedar exterior, block foundation, asphalt roof, forced air and central AC, 100-amp service. Edina schools.
 
-User-supplied entry; sale status and previous sale date unconfirmed.
+Prior sale date corrected from 2029-06-10 to 2019-06-10; price corrected from $538,000 to $538,023. Older Zillow record shows 2,540 sq ft, 8,929 sq ft lot and two three-quarter baths; current MLS #7155450 reports 2,506 finished sq ft, 9,147 sq ft lot and one full plus one three-quarter bath. Current MLS values retained. MLS list date Dec 1; some syndicators show Dec 2. Zillow's indexed page is older and shows off market. No confirmed 2026 sale; exclude from recent closed-sale calculations. User's original location note retained.
 
-Listing URL not retained in available records.
+## Recorded listing links
+
+https://www.zillow.com/homedetails/6121-Beard-Ave-S-Edina-MN-55410/1886430_zpid/
+
+https://www.westmetroliving.com/property-search/detail/47/7155450/6121-beard-avenue-s-edina-mn-55410/
+
+https://www.themlsonline.com/minnesota-real-estate/listings/property/7155450/6121-Beard-Avenue-S-Edina-MN-55410
 
 # 13 7132 Glouchester Ave
 
