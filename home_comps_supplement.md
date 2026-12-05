@@ -42,6 +42,8 @@ Companion to home_comps_20.csv. This report consolidates the master CSV, user-su
 
 20 4850 W 64th St \| \$705,000
 
+21 6332 Wilryan Ave \| \$635,000
+
 # 01 6620 Limerick Ln
 
 Edina • 55439 • Sold
@@ -641,3 +643,42 @@ One full and two three-quarter baths. Partially finished basement; refinished ha
 ## Recorded listing link
 
 https://www.zillow.com/homedetails/4850-W-64th-St-Edina-MN-55435/1967686_zpid/
+
+# 21 6332 Wilryan Ave
+
+Edina • 55439 • Sold
+
+## Property profile
+
+3 bedrooms | 2 full bathrooms | Built 1958 | 2-car attached
+
+Reported finished area: 2,447 sq ft; above grade: 1,468; below grade: 979 (40.0%). Lot: 9,791 sq ft. Annual taxes: $6,268 (2026); $5,919 (2025).
+
+Location: Normandale Park.
+
+## Listing and sale history
+
+| Event | Date | Price |
+|---|---|---:|
+| Earlier sale | 1981-10-01 | $85,000 |
+| Previous listing | 2014-07-11 | $329,900 |
+| Previous sale | 2014-09-15 | $325,000 |
+| Initial listing | 2026-04-16 | $630,000 |
+| Removed | 2026-04-17 | $630,000 |
+| Latest listing | 2026-04-23 | $630,000 |
+| Pending | 2026-05-05 | $630,000 |
+| Recorded sale | 2026-06-08 | $635,000 |
+
+Recorded sale / finished area: $259.50 per sq ft. Sold $5,000 (0.79%) above asking; nominal appreciation since 2014: 95.4%, not adjusted for improvements.
+
+## Detailed notes and verification flags
+
+Single-story home with remodeled kitchen and main bathroom, four-season porch with separate furnace, vaulted ceiling, lower-level primary suite with soaking tub and separate shower, finished walkout recreation room, three fireplaces, storage/flex space under garage, fenced yard and paver patio/driveway. Landscaping updated in 2020. Block foundation, forced air, central air, 100-amp electrical service.
+
+MLS room details place two bedrooms upstairs and one downstairs, while listing prose suggests three upstairs; verify. Redfin public facts report 3.5 baths, 1,904 sq ft and 9,583 sq ft lot, versus MLS 2 baths, 2,447 finished sq ft and 9,791 sq ft lot. Retained MLS values. Closed Zillow snapshot reports 13 cumulative days on market; older snapshot reports 46. Redfin also reports April 30 relisting. CSV uses April 23 listing date for final MLS episode (#7058410), not April 16 initial episode.
+
+## Recorded listing links
+
+https://www.zillow.com/homedetails/6332-Wilryan-Ave-Edina-MN-55439/1721387_zpid/
+
+https://www.redfin.com/MN/Edina/6332-Wilryan-Ave-55439/home/51294905
