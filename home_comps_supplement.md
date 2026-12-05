@@ -397,6 +397,15 @@ Updated rambler with granite kitchen counters, stainless appliances, hardwood fl
 
 Prior sale date corrected from 2029-06-10 to 2019-06-10; price corrected from $538,000 to $538,023. Older Zillow record shows 2,540 sq ft, 8,929 sq ft lot and two three-quarter baths; current MLS #7155450 reports 2,506 finished sq ft, 9,147 sq ft lot and one full plus one three-quarter bath. Current MLS values retained. MLS list date Dec 1; some syndicators show Dec 2. Zillow's indexed page is older and shows off market. No confirmed 2026 sale; exclude from recent closed-sale calculations. User's original location note retained.
 
+## User observations (2026-12-05)
+
+- Roof replaced in 2022, per user; documentation not independently verified.
+- Basement bathroom and bedroom considered unattractive by user; bedroom is small, more office-sized, with a twin Murphy bed.
+- Finished basement has suspended acoustic ceiling tiles (office-style).
+- Upstairs bedrooms are on the smaller side, with very limited closet space.
+
+Valuation implications: roof is a positive condition factor; basement finish quality, bedroom utility and storage are qualitative comparison factors. No measured bedroom dimensions or market-supported dollar adjustments established. Retain reported MLS bedroom count and square footage.
+
 ## Recorded listing links
 
 https://www.zillow.com/homedetails/6121-Beard-Ave-S-Edina-MN-55410/1886430_zpid/
